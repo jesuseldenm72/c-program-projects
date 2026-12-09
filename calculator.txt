@@ -1,0 +1,23 @@
+#include <stdio.h>
+#include<math.h>
+void main()
+{
+ float a,b,ch;
+    printf("enter two numbers :");
+    scanf("%f %f",&a,&b);
+    printf("1.sum\n2.subract\n3.multiply\n4.divide\n5.power\nenter your choice :");
+    scanf("%f",&ch);
+        if(ch==1){
+        printf("addition of two number is %f",a+b);}
+            else if(ch==2){
+            printf("subraction of two number is %f",a-b);}
+            else if(ch==3){
+          printf("multiplication of two num is %f",a*b);}    
+            else if(ch==4){
+            printf("division of two num is %f",a/b);}
+                else if(ch==5)
+                    printf("power of two num is %f",pow(a,b));
+        else{
+            printf("invalid");
+        }
+}
