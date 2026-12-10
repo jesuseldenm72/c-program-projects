@@ -1,0 +1,11 @@
+#include<stdio.h>
+void main()
+{
+    int n1,fact=1,i;
+    scanf("%d",&n1);
+    for(i=n1;i>1;i--)
+    {
+        fact=fact*i;
+    }
+    printf("%d",fact);
+}
