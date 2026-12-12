@@ -1,0 +1,26 @@
+#include<stdio.h>
+#include<stdlib.h>
+void main(){
+    char ch;
+    int sum;
+    scanf("%c",&ch);
+    if(ch>=65 && ch<=90){
+    int ascii=(int)ch;
+    //printf("%d\n",ascii);
+    sum=ascii+32;
+    ch=(char)sum;
+    printf("%c",ch);
+        
+    }
+    else if(ch>=97 && ch<=128){
+        int ascii=(int)ch;
+    //printf("%d\n",ascii);
+    sum=ascii-32;
+    ch=(char)sum;
+    printf("%c",ch);
+    }
+    else{
+        printf("invalid number");
+    }
+    
+}
