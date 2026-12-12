@@ -1,0 +1,45 @@
+#include<stdio.h>
+#include<stdlib.h>
+#include<time.h>
+void password(){
+int mob,otp,user_otp,emer=1001,emercode,ch;
+    char new_pass[20];
+printf("\n RESET PASSWORD \nenter your mobile number :\n ");
+scanf("%d",&mob);
+    printf("1.emergency try \n2.go with otp\n");
+    printf("enter the choice\n");
+    scanf("%d",&ch);
+    switch(ch){
+        case 1:
+    printf("EMERGENCY WAY\n enter the emergency code to login your account instanly\n");
+    
+        scanf("%d",&emercode);
+            //printf("%d  %d ",emer,emercode);
+        if(emer==emercode){
+        printf("login to your account succesfully");
+        }
+        break;
+        case 2:
+printf("OTP has sent to your mobie number successfully\n ");
+srand(time(0));
+otp=10000+rand()%9000;
+printf("%d",otp);
+printf("\nenter the OTP\n");
+scanf("%d",&user_otp);
+if(user_otp==otp){
+    printf("your OTP is correct\n enter new password\n");
+    scanf("%s",&new_pass);
+    printf("password reset successfully");
+    return;
+}
+    else{
+        printf("wrong password");
+        password();
+    }
+    }
+}
+    void main(){
+    password();
+    }
+    
+
