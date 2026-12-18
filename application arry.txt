@@ -1,0 +1,52 @@
+#include <stdio.h>
+int main() {
+    int r;
+ 
+    int i,j,reg,len,n;
+    printf("enter number of students :");
+    scanf("%d",&r);
+       int class[r];
+    for(i=0;i<r;i++){
+        printf("enter register number :");
+        scanf("%d",&class[i]);
+        len=sizeof(class)/sizeof(class[0]);
+    }
+    int target=0,ch;
+    printf("enter your register num to search :\n");
+    scanf("%d",&reg);
+    for(i=0;i<r;i++){
+        if(reg==class[i]){
+            target=1;
+        }
+    }
+    if(target==1){
+        printf("you have already reistered\n");
+    }
+    else{
+        printf("not registered\n press 1 for register \n press 2 for exit \n");
+            scanf("%d",&ch);
+            if(ch==1){
+            printf("enter your reg number to enter :\n");
+            scanf("%d",&n);
+               // r=r+1;
+            if(len==r){
+               printf("no space to enter\n");
+            }
+           else{
+               class[r] = n;
+                r++;
+            }
+
+   // for(int i = 0; i < r; i++) {
+       // printf("%d ",class[i]);
+    }
+            }
+        for(int i = 0; i < r; i++) {
+        printf("%d ",class[i]);
+            }
+        if(ch==2){
+            printf("exit ");
+            return 0;
+        }
+    return 0;
+}
